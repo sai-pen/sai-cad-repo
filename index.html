@@ -1,109 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sai CAD Design Portfolio</title>
-  <!-- Load Google model-viewer for interactive 3D CAD models -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sai CAD Design Portfolio</title>
+<!-- Load Google model-viewer for interactive 3D CAD models -->
   <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      margin: 0;
-      background-color: #f4f6f8;
-      color: #1f2937;
-    }
-    header {
-      background-color: #111827;
-      color: #ffffff;
-      padding: 3rem 1.5rem;
-      text-align: center;
-    }
-    header h1 { margin: 0 0 0.5rem; font-size: 2.2rem; }
-    header p { margin: 0; color: #9ca3af; font-size: 1.1rem; }
-    .container {
-      max-width: 1100px;
-      margin: 2.5rem auto;
-      padding: 0 1.5rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 2rem;
-    }
-    .card {
-      background: #ffffff;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    model-viewer, .card img {
-      width: 100%;
-      height: 300px;
-      background-color: #e5e7eb;
-      object-fit: cover;
-    }
-    .card-body { padding: 1.5rem; flex-grow: 1; }
-    .card-body h2 { margin: 0 0 0.5rem; font-size: 1.3rem; }
-    .card-body p { margin: 0 0 1.25rem; color: #4b5563; line-height: 1.5; }
-    .btn {
-      display: inline-block;
-      padding: 0.6rem 1.1rem;
-      background-color: #2563eb;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: 500;
-      font-size: 0.95rem;
-    }
-    .btn:hover { background-color: #1d4ed8; }
-    footer {
-      text-align: center;
-      padding: 2rem;
-      color: #6b7280;
-      font-size: 0.9rem;
-    }
-  </style>
+<style>
+body {
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+margin: 0;
+background-color: #f4f6f8;
+color: #1f2937;
+}
+header {
+background-color: #111827;
+color: #ffffff;
+padding: 3rem 1.5rem;
+text-align: center;
+}
+header h1 { margin: 0 0 0.5rem; font-size: 2.2rem; }
+header p { margin: 0; color: #9ca3af; font-size: 1.1rem; }
+.container {
+max-width: 1100px;
+margin: 2.5rem auto;
+padding: 0 1.5rem;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 2rem;
+}
+.card {
+background: #ffffff;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+overflow: hidden;
+display: flex;
+flex-direction: column;
+}
+model-viewer, .card img {
+width: 100%;
+height: 300px;
+background-color: #e5e7eb;
+object-fit: cover;
+}
+.card-body { padding: 1.5rem; flex-grow: 1; }
+.card-body h2 { margin: 0 0 0.5rem; font-size: 1.3rem; }
+.card-body p { margin: 0 0 1.25rem; color: #4b5563; line-height: 1.5; }
+.btn {
+display: inline-block;
+padding: 0.6rem 1.1rem;
+background-color: #2563eb;
+color: #ffffff;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+font-size: 0.95rem;
+}
+.btn:hover { background-color: #1d4ed8; }
+footer {
+text-align: center;
+padding: 2rem;
+color: #6b7280;
+font-size: 0.9rem;
+}
+</style>
 </head>
 <body>
 
-  <header>
-    <h1>Sai — CAD Portfolio</h1>
-    <p>Mechanical Design • 3D Modeling • 2D Technical Drawings</p>
-  </header>
+<header>
+<h1>Sai — CAD Portfolio</h1>
+<p>Mechanical Design • 3D Modeling • 2D Technical Drawings</p>
+</header>
 
-  <main class="container">
-    <!-- CARD 1: Interactive 3D CAD Model -->
-    <div class="card">
-      <model-viewer 
-        src="assets/my-model.glb" 
-        alt="3D CAD Model" 
-        auto-rotate 
-        camera-controls 
-        shadow-intensity="1">
-      </model-viewer>
-      <div class="card-body">
-        <h2>Interactive 3D Part</h2>
-        <p>Click and drag to rotate, or scroll to zoom into this 3D assembly.</p>
-        <a class="btn" href="assets/blueprint-drawing.pdf" target="_blank">View 2D PDF Drawing</a>
-      </div>
-    </div>
+<main class="container">
+<!-- CARD 1: Interactive 3D CAD Model -->
+<div class="card">
+<model-viewer 
+src="assets/my-model.glb" 
+alt="3D CAD Model" 
+auto-rotate 
+camera-controls 
+shadow-intensity="1">
+</model-viewer>
+<div class="card-body">
+<h2>Interactive 3D Part</h2>
+<p>Click and drag to rotate, or scroll to zoom into this 3D assembly.</p>
+<a class="btn" href="assets/blueprint-drawing.pdf" target="_blank">View 2D PDF Drawing</a>
+</div>
+</div>
 
-    <!-- CARD 2: Rendered Image + 2D Blueprint -->
-    <div class="card">
-      <img src="assets/assembly-render.png" alt="CAD Assembly Render" />
-      <div class="card-body">
-        <h2>Mechanical Assembly</h2>
-        <p>Designed with tolerance analysis and bill of materials included in the drawing.</p>
-        <a class="btn" href="assets/blueprint-drawing.pdf" target="_blank">Open Blueprint (PDF)</a>
-      </div>
-    </div>
-  </main>
+<!-- CARD 2: Rendered Image + 2D Blueprint -->
+<div class="card">
+<img src="assets/assembly-render.png" alt="CAD Assembly Render" />
+<div class="card-body">
+<h2>Mechanical Assembly</h2>
+<p>Designed with tolerance analysis and bill of materials included in the drawing.</p>
+<a class="btn" href="assets/blueprint-drawing.pdf" target="_blank">Open Blueprint (PDF)</a>
+</div>
+</div>
+</main>
 
-  <footer>
-    Hosted on GitHub Pages • Replace the files in /assets with your own designs
-  </footer>
+<footer>
+Hosted on GitHub Pages • Replace the files in /assets with your own designs
+</footer>
 
 </body>
 </html>
-
